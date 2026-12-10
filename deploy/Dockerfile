@@ -22,7 +22,7 @@ WORKDIR /app
 COPY src /app/src
 # train_lora needs peft; install here so a src-only release gains it without waiting for the next
 # runtime-t rebuild (requirements.txt pins the SAME version; tests/test_peft_pin.py keeps them equal).
-RUN pip3 install --no-cache-dir 'peft==0.21.2'
+RUN pip3 install --no-cache-dir 'peft==0.21.3'
 ENV PYTHONPATH=/app/src \
     HOST=0.0.0.0 \
     PORT=8000
