@@ -11,6 +11,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  merge_group:
+    types: [checks_requested]
 
 # Least-privilege CI token (fork-safety + public-repo hardening): this suite only reads the
 # code and runs pytest -- it never writes the repo, pushes images, or needs any secret. Pinning
